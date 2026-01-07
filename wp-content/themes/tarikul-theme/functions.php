@@ -12,23 +12,23 @@ if ( ! defined( 'ABSPATH' ) ) {
 }
 
 /**
- * Enqueue parent and child theme styles
+ * Enqueue theme styles and scripts
  */
 function tarikul_theme_enqueue_styles() {
-    // Enqueue parent theme stylesheet
-    wp_enqueue_style( 
-        'parent-style', 
-        get_template_directory_uri() . '/style.css',
-        array(),
-        wp_get_theme()->parent()->get('Version')
-    );
-    
-    // Enqueue child theme stylesheet
+    // Enqueue theme stylesheet
     wp_enqueue_style( 
         'tarikul-theme-style',
         get_stylesheet_uri(),
-        array( 'parent-style' ),
+        array(),
         wp_get_theme()->get('Version')
+    );
+
+    // Enqueue Google Fonts (optional)
+    wp_enqueue_style(
+        'tarikul-theme-fonts',
+        'https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap',
+        array(),
+        null
     );
 
     // Enqueue custom JavaScript

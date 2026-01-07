@@ -1,6 +1,6 @@
 # Tarikul Theme
 
-A modern, responsive one-page WordPress child theme for personal portfolios.
+A modern, responsive one-page WordPress theme for personal portfolios.
 
 ## Features
 
@@ -11,13 +11,13 @@ A modern, responsive one-page WordPress child theme for personal portfolios.
 - ⚡ Fast and lightweight
 - 🎯 SEO-friendly
 - 🌈 Customizable color scheme
+- 🎭 Independent theme (no parent theme required)
 
 ## Installation
 
 1. Upload the `tarikul-theme` folder to `/wp-content/themes/`
-2. Make sure the parent theme (Twenty Twenty-Four) is installed
-3. Activate the theme from WordPress admin panel
-4. Go to **Appearance → Themes** and activate "Tarikul Theme"
+2. Activate the theme from WordPress admin panel
+3. Go to **Appearance → Themes** and activate "Tarikul Theme"
 
 ## Setup
 
@@ -63,14 +63,26 @@ Edit `/wp-content/themes/tarikul-theme/style.css` to change:
 
 ```
 tarikul-theme/
-├── style.css           # Main stylesheet with all custom styles
-├── functions.php       # Theme functions and setup
-├── front-page.php      # One-page homepage template
-├── screenshot.png      # Theme screenshot
+├── style.css              # Main stylesheet with all custom styles
+├── functions.php          # Theme functions and setup
+├── header.php             # Header template
+├── footer.php             # Footer template
+├── index.php              # Main template file
+├── front-page.php         # One-page homepage template
+├── single.php             # Single post template
+├── page.php               # Page template
+├── search.php             # Search results template
+├── screenshot.png         # Theme screenshot
+├── README.md              # Documentation
 ├── js/
-│   └── custom.js       # Custom JavaScript
-└── inc/
-    └── template-tags.php  # Custom template functions
+│   └── custom.js          # Custom JavaScript
+├── inc/
+│   └── template-tags.php  # Custom template functions
+└── template-parts/
+    ├── content.php        # Post content template
+    ├── content-page.php   # Page content template
+    ├── content-search.php # Search result template
+    └── content-none.php   # No results template
 ```
 
 ## Customization
@@ -100,7 +112,6 @@ The one-page layout includes:
 
 - WordPress 6.0 or higher
 - PHP 7.4 or higher
-- Parent Theme: Twenty Twenty-Four
 - Recommended Plugin: TRK Skills API
 
 ## Browser Support
